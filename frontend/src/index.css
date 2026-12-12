@@ -5,6 +5,10 @@
 
 @custom-variant dark (&:is(.dark *));
 
+body{
+  background-color: #0A1633;
+}
+
 @theme inline {
     --font-heading: var(--font-sans);
     --font-sans: 'Inter Variable', sans-serif;

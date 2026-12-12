@@ -1,9 +1,17 @@
-import React from 'react'
+import CtaBanner from "@/components/home/CtaBanner";
+import About from "@/components/home/About";
+import Experience from "@/components/home/Experience";
+import Hero from "@/components/home/Hero";
 
-const Home = () => {
+export default function Home() {
   return (
-    <div>Home</div>
-  )
+    <>
+      <Hero />
+      <About />
+      <Experience />
+      <div className="pt-8">
+        <CtaBanner />
+      </div>
+    </>
+  );
 }
-
-export default Home
