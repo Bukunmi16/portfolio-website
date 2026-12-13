@@ -6,7 +6,7 @@ import { EXPERIENCE } from "@/data/experience";
 
 export default function Experience() {
   return (
-    <section id="experience" className="mx-auto max-w-6xl scroll-mt-24 px-4 py-20 sm:px-6 lg:px-8">
+    <section id="experience" className="md:mx-auto  ml-2 max-w-6xl scroll-mt-24 px-4 py-20 sm:px-6 lg:px-8">
       <SectionHeading
         eyebrow="// experience"
         title="Where I've worked and studied"

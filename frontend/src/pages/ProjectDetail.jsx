@@ -52,15 +52,16 @@ export default function ProjectDetail() {
             {(live || repo) && (
               <div className="mt-6 flex flex-wrap gap-3">
                 {live && (
-                  <Button asChild className="rounded-full bg-gradient-to-b from-blue-500 to-blue-700 px-6 text-white shadow-[0_0_24px_rgba(37,99,235,0.55)] hover:brightness-110">
-                    <a href={live} target="_blank" rel="noopener noreferrer">
-                      Live demo <ExternalLink className="ml-1 h-4 w-4" aria-hidden="true" />
+                  <Button asChild className=" border-none rounded-full bg-gradient-to-b from-blue-500 to-blue-700 px-6 text-white shadow-[0_0_24px_rgba(37,99,235,0.55)] hover:brightness-110">
+                    <a href={live} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2">
+                      Live demo
+                      <ExternalLink className="ml-1 h-4 w-4" aria-hidden="true" />
                     </a>
                   </Button>
                 )}
                 {repo && (
                   <Button asChild variant="outline" className="rounded-full border-white/15 bg-[#050B1F]/70 px-6 text-slate-200 hover:border-blue-500/50 hover:bg-[#0A1633] hover:text-white">
-                    <a href={repo} target="_blank" rel="noopener noreferrer">
+                    <a href={repo} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2">
                       <FaGithub className="mr-2 h-4 w-4" aria-hidden="true" /> Source code
                     </a>
                   </Button>

@@ -107,7 +107,7 @@ export default function Header() {
         <Button
           asChild
           size="sm"
-          className="h-9 rounded-full border-none bg-gradient-to-b from-blue-500 to-blue-700 px-4 text-sm font-semibold text-white ring-1 ring-inset ring-white/20 shadow-[0_0_12px_rgba(37,99,235,0.35)] transition-all duration-300 hover:brightness-110 hover:shadow-[0_0_20px_rgba(59,130,246,0.55)]"
+          className="h-9 hidden lg:block rounded-full border-none bg-gradient-to-b from-blue-500 to-blue-700 px-4 text-sm font-semibold text-white ring-1 ring-inset ring-white/20 shadow-[0_0_12px_rgba(37,99,235,0.35)] transition-all duration-300 hover:brightness-110 hover:shadow-[0_0_20px_rgba(59,130,246,0.55)]"
         >
           <Link to="/contact" className="inline-flex items-center gap-1.5">
             <span>Let's Talk</span>

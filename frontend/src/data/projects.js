@@ -64,7 +64,7 @@ export const PROJECTS = [
       { title: "Cross-origin cookies", text: "Worked through Set-Cookie being blocked across origins between the two deployments." },
       { title: "Production build failure", text: "Resolved a Vite build failure caused by dependencies being misplaced in devDependencies." },
     ],
-    links: { live: "", repo: "" },
+    links: { live: "https://expense-tracker-is2h.onrender.com/dashboard", repo: "https://github.com/Bukunmi16/expense-tracker" },
   },
   {
     slug: "eatery-ordering-app",
