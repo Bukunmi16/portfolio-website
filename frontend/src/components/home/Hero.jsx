@@ -70,7 +70,7 @@ export default function Hero() {
 
           <h1 className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
             Hi, I&apos;m{" "}
-            <span className="bg-gradient-to-r from-white via-blue-200 to-blue-500 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-white via-blue-200 to-blue-500 bg-clip-text">
               {PROFILE.firstName}
             </span>
           </h1>
