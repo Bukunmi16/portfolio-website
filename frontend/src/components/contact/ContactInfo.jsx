@@ -7,8 +7,8 @@ const focusRing =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400/80 focus-visible:ring-offset-2 focus-visible:ring-offset-black";
 
 const METHODS = [
-  { label: "Email", value: PROFILE.social.email.replace("mailto:", "bukunmiadigun@gmail.com"), href: PROFILE.social.email, icon: Mail },
-  { label: "GitHub", value: PROFILE.social.github.replace("https://", "bukunmi16"), href: PROFILE.social.github, icon: FaGithub },
+  { label: "Email", value: PROFILE.social.email.replace("mailto:", ""), href: PROFILE.social.email, icon: Mail },
+  { label: "GitHub", value: PROFILE.social.github.replace("https://", ""), href: PROFILE.social.github, icon: FaGithub },
 //   { label: "LinkedIn", value: PROFILE.social.linkedin.replace("https://www.", ""), href: PROFILE.social.linkedin, icon: FaLinkedinIn },
 ];
 

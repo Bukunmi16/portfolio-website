@@ -6,13 +6,13 @@ export const PROFILE = {
   summary:
     "I design and ship complete MERN applications: secure APIs, clean data models and fast, polished interfaces that real businesses can depend on.",
   availability: "Open to remote roles & freelance projects",
-  location: "Ibadan, Nigeria",
+  location: "Oyo State, Nigeria",
   image: "https://res.cloudinary.com/jkjwwa8p/image/upload/v1797099706/headshot1.jpg", // put your photo in /public/images/profile.jpg
   resume: "/Adigun_Oluwabukunmi_Resume.pdf", // put your CV in /public
   social: {
-    github: "https://github.com/your-username",
-    linkedin: "https://www.linkedin.com/in/your-username",
-    email: "mailto:you@example.com",
+    github: "https://github.com/bukunmi16",
+    linkedin: "https://www.linkedin.com/in/bukunmi16",
+    email: "mailto:bukunmiadigun14@gmail.com",
   },
   stats: [
     { value: "6 mo", label: "Tech-team internship at Genomac" },
